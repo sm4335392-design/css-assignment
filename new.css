@@ -1,0 +1,97 @@
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #fff;
+    color: teal;
+   margin-left: 10%;
+  margin-right: 10%;
+    
+ 
+}
+img {
+    
+    
+    width: 120px;
+    height: 120px;
+    
+}
+
+
+
+#container {
+    border: 5px solid green;
+    width: 80%;
+    margin: 0 auto;
+    background: #e9fbfb;
+    
+}
+
+#header {
+    border: 3px solid red;
+    margin: 0;
+    padding: 0;
+    color: teal;
+    background-color: white;
+    
+}
+
+#header h1 {
+    margin: 05px;
+    font-size: bold;
+    
+    
+}
+
+#tagline {
+    border: 3px solid orange;
+    margin: 0;
+    
+    background-color: white;
+    
+    
+}
+
+.entry {
+    border: 5px solid blue;
+    margin: 10px 0 0 0;
+    padding: 5px;
+    color: teal;
+            /* Neela border */
+                
+     
+}
+     
+    
+
+.time{
+border: 5px solid purple;
+font-weight: bold;
+
+
+
+}
+.id{
+    font-weight: bold;
+    
+}
+
+
+
+
+
+
+
+
+ img {
+    display: block;
+    margin: 10px 0;
+    
+    width: 200px;
+        
+                   /* Andar thoda space *              /* Upar thoda space */
+}
+
+
+#footer {
+    text-align: center;
+    padding: 10px;
+} */

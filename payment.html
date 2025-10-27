@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment Form</title>
+  <link rel="stylesheet" href="payment.css">
+
+  <!-- FontAwesome for card icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <h1>Payment Form</h1>
+
+  <div class="form-box">
+    
+
+    <form>
+      
+        
+      <!-- Step 1 -->
+       
+      <h2 id="section">Step 1: Your details</h2>
+      <div class="box">
+      <label for="name">Name</label>
+      <input type="text" id="name" placeholder="First and last name" required>
+      </div><br>
+      <div class="box">
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="example@domain.com" required>
+</div><br><div class="box">
+      <label for="phone">Phone</label>
+      <input type="tel" id="phone" placeholder="Eg. +92345 0000000" required>
+</div>
+<br>
+      <!-- Step 2 -->
+      <h2 id="section">Step 2: Delivery address</h2>
+      <div class="box">
+      <label for="address">Address</label>
+      <textarea id="address" rows="3"></textarea>
+</div><br><div class="box">
+      <label for="postcode">Post code</label>
+      <input type="text" id="postcode">
+</div><br><div class="box">      <label for="country">Country</label>
+      <input type="text" id="country">
+</div>
+<br>
+      <!-- Step 3 -->
+      <h2 id="section">Step 3: Card details</h2>
+      <div class="box">
+      <label>Card type</label>
+      <div class="card-type">
+        <label><input type="radio" name="card" checked> <i class="fa-brands fa-cc-visa"></i> VISA</label>
+        <label><input type="radio" name="card"> <i class="fa-solid fa-credit-card"></i> Debit</label>
+        <label><input type="radio" name="card"> <i class="fa-brands fa-cc-mastercard"></i> Mastercard</label>
+      </div></div><br>
+<div class="box">
+      <label for="cardnum">Card number</label>
+      <input type="text" id="cardnum"></div><br>
+<div class="box">
+      <label for="security">Security code</label>
+      <input type="text" id="security"></div>
+<br><div class="box">
+      <label for="cardname">Name on card</label>
+      <input type="text" id="cardname" placeholder="Exact name as on the card">
+</div>
+      <button type="submit" class="buy-btn">BUY IT!</button>
+    </form>
+  </div>
+<header>Header</header>
+    <main>
+        <section class="articles">
+            <article>Article 1</article>
+            <article>Article 2</article>
+            <article>Article 3</article>
+            <article>Article 4</article>
+            <article>Article 5</article>
+            <article>Article 6</article>
+        </section>
+        <aside>Aside</aside>
+    </main>
+    <footer>Footer</footer>
+</body>
+</html>

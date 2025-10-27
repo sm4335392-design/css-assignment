@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Awesome Quiz Application</title>
+  <link rel="stylesheet" href="five.css" />
+
+  <!-- FontAwesome for icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+<body>
+  <div class="quiz-container">
+    <header>
+      <h2>Awesome Quiz Application</h2>
+      <div class="timer">
+        <span>Time Left</span>
+        <span id="time">08</span>
+      </div>
+    </header>
+
+    <div class="quiz-body">
+      <h3>1. What does HTML stand for?</h3>
+      <div class="option-list">
+        <div class="option"><span>Hyper Text Preprocessor</span></div>
+        <div class="option correct">
+          <span>Hyper Text Markup Language</span>
+          <i class="fa-solid fa-check"></i>
+        </div>
+        <div class="option wrong">
+          <span>Hyper Text Multiple Language</span>
+          <i class="fa-solid fa-xmark"></i>
+        </div>
+        <div class="option"><span>Hyper Tool Multi Language</span></div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="question-count">1 of 5 Questions</div>
+      <button class="next-btn">Next Que</button>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,180 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Body background and centering */
+body {
+  background: #f4f4f4;
+  
+  
+  justify-content: center;
+  align-items: center;
+  
+}
+
+h1{
+    margin-left: 27%;
+}
+.box{
+  border:  1px solid white;
+  background-color: rgb(243, 126, 113)
+  
+
+}
+#section{
+     color: #c86050;
+    font-weight: bold;
+    margin-bottom: 3px;
+    font-size: 1.1em;
+}
+
+/* Outer box — same orange as image */
+.form-box {
+
+  
+    background: #fc645a;
+    padding: 16px;
+    border-radius: 8px;
+    width: 350px;
+    margin: 30px auto;
+    
+
+  
+}
+
+
+
+
+/* Label styling */
+label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+/* Input fields & textareas */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+
+textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  outline: none;
+}
+
+/* Textarea fixed height */
+textarea {
+  resize: none;
+}
+
+/* Card type radio buttons */
+.card-type {
+  display: flex;
+  justify-content: space-between;
+  background: #f76c58;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.card-type label {
+  color: #fff;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.card-type i {
+  font-size: 18px;
+}
+
+/* Button */
+.buy-btn {
+  background: #b9392b;
+  color: #fff;
+  border: none;
+  width: 100%;
+  padding: 10px;
+  border-radius: 20px;
+  font-weight: 600;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.buy-btn:hover {
+  background: #8b2a1f;
+  transform: scale(1.03);
+}
+header {
+    background: #8918c9;
+    color: #fff;
+    text-align: center;
+    padding: 22px 0 10px 0;
+    font-size: 1em;
+    font-weight: 500;
+    width: 85vw;
+    margin: 30px auto 0 auto;
+    border-radius: 2px;
+}
+
+main {
+    display: flex;
+    width: 85vw;
+    margin: 0 auto;
+    min-height: 400px;
+}
+
+.articles {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    background: transparent;
+    padding: 10px 0 10px 0;
+}
+
+article {
+    background: #ededed;
+    color: #222;
+    margin: 0 16px;
+    padding: 20px 0 10px 20px;
+    font-size: 0.98em;
+    border-radius: 3px;
+    text-align: left;
+    box-sizing: border-box;
+    min-height: 28px;
+}
+
+aside {
+    background: #aad6e4;
+    width: 38vw;
+    margin-left: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #333;
+    font-size: 1em;
+}
+
+footer {
+    background: #ffd100;
+    color: #333;
+    text-align: center;
+    padding: 17px 0 8px 0;
+    font-size: 1em;
+    font-weight: 500;
+    width: 85vw;
+    margin: 0 auto 30px auto;
+    border-radius: 2px;
+}
